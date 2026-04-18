@@ -1,0 +1,46 @@
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+
+# ── Environment & Secrets ───────────────────────────────────
+.env
+.env.local
+.env.production
+
+# ── Database ────────────────────────────────────────────────
+jobs.db
+*.db-journal
+*.sqlite3
+
+# ── IDE / Editor ────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── OS / Personal ──────────────────────────────────────────
+_make_shortcut.vbs
+start_portal.vbs
+SETUP_GUIDE.md
+_reset_scores.py
+*.lnk
+desktop.ini
+
+# ── Gemini / AI tools ──────────────────────────────────────
+.gemini/
+.cursor/
+
+# ── Logs ────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Playwright browsers (users install locally) ────────────
+playwright/
